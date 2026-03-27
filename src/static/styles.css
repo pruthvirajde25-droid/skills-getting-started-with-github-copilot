@@ -137,16 +137,42 @@ button:hover {
 }
 
 .activity-card ul {
-  list-style-type: disc;
-  margin-left: 20px;
+  list-style: none;
+  margin-left: 0;
   margin-top: 5px;
   margin-bottom: 10px;
 }
 
 .activity-card ul li {
-  margin-bottom: 5px;
-  padding-left: 5px;
+  margin-bottom: 8px;
+  padding: 8px;
   color: #555;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+}
+
+.participant-item span {
+  flex-grow: 1;
+}
+
+.delete-btn {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+  margin-left: 8px;
+}
+
+.delete-btn:hover {
+  background-color: #e63946;
 }
 
 .activity-card strong {
